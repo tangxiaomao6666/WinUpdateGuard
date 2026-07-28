@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinUpdateGuard.Core\WinUpdateGuard.Core.csproj" />
+    <ProjectReference Include="..\WinUpdateGuard.Windows\WinUpdateGuard.Windows.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>WinUpdateGuard</AssemblyName>
+    <RootNamespace>WinUpdateGuard.App</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>WinUpdateGuard</Product>
+    <Description>Reversible Windows 11 automatic update control.</Description>
+    <Authors>WinUpdateGuard contributors</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+  </PropertyGroup>
+
+</Project>

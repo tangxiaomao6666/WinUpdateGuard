@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WinUpdateGuard.App/WinUpdateGuard.App.csproj" />
+    <Project Path="src/WinUpdateGuard.Core/WinUpdateGuard.Core.csproj" />
+    <Project Path="src/WinUpdateGuard.Windows/WinUpdateGuard.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WinUpdateGuard.ReadOnlyChecks/WinUpdateGuard.ReadOnlyChecks.csproj" />
+    <Project Path="tests/WinUpdateGuard.Tests/WinUpdateGuard.Tests.csproj" />
+  </Folder>
+</Solution>

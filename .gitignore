@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# IDE state
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Test and publish artifacts
+TestResults/
+*.trx
+*.pdb
+
+# Local recovery data must never be committed
+state.json
+state-*.json
