@@ -1,5 +1,7 @@
 # WinUpdateGuard
 
+[简体中文](README.md) | [English](README.en.md)
+
 > Safe to pause. Easy to restore.
 
 WinUpdateGuard 是一个面向 Windows 11 的开源自动更新控制工具。它提供两个明确的操作：关闭自动更新，以及按恢复快照重新开启自动更新。
